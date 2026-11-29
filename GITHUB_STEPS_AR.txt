@@ -1,0 +1,19 @@
+رفع TerraGrid إلى GitHub من الكمبيوتر
+
+1. افتح github.com وسجّل الدخول.
+2. اضغط New repository.
+3. الاسم: TerraGrid
+4. اختر Private (موصى به في البداية).
+5. اترك Add a README وAdd .gitignore غير محددين.
+6. أنشئ المستودع وانسخ رابط HTTPS.
+7. افتح Terminal داخل مجلد TerraGrid المنزّل.
+8. نفّذ الأوامر التالية، واستبدل الرابط بالرابط الذي نسخته:
+
+   git init
+   git add .
+   git commit -m "Initial TerraGrid project"
+   git branch -M main
+   git remote add origin https://github.com/YOUR-USERNAME/TerraGrid.git
+   git push -u origin main
+
+لا ترسل كلمة المرور أو رمز الدخول. إذا ظهر طلب تسجيل دخول، أكمله من نافذة GitHub الرسمية.

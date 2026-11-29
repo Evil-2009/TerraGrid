@@ -1,0 +1,12 @@
+{
+  "expo": {
+    "name": "TerraGrid",
+    "slug": "terragrid",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "ios": { "supportsTablet": true, "infoPlist": { "NSCameraUsageDescription": "TerraGrid uses the camera to capture field photos.", "NSPhotoLibraryAddUsageDescription": "TerraGrid saves stamped field photos to your photo library." } },
+    "android": { "permissions": ["CAMERA", "READ_MEDIA_IMAGES"] },
+    "plugins": ["expo-camera", "expo-media-library"]
+  }
+}
